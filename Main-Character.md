@@ -1,0 +1,1 @@
+**This page will show the status of work completed for the game's main character.**
